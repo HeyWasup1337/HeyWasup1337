@@ -1,38 +1,38 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Sardor%20Tashmatov&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:06b6d4&height=200&section=header&text=Engineer&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full-stack+%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;Python+%C2%B7+Django+%C2%B7+JavaScript;Telegram-%D0%B1%D0%BE%D1%82%D1%8B+%D0%B8+SaaS;%D0%9E%D1%82+%D0%B8%D0%B4%D0%B5%D0%B8+%D0%B4%D0%BE+%D0%B4%D0%B5%D0%BF%D0%BB%D0%BE%D1%8F" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Full-stack+Developer;Python+%C2%B7+Django+%C2%B7+JavaScript;Telegram+bots+%26+SaaS;From+idea+to+deployment" alt="Typing SVG" /></a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=HeyWasup1337&color=6366f1&style=flat-square&label=Просмотры+профиля" alt="profile views"/>
-  <a href="https://engineer144014.pythonanywhere.com"><img src="https://img.shields.io/badge/Портфолио-online-06b6d4?style=flat-square&logo=googlechrome&logoColor=white" alt="portfolio"/></a>
+  <img src="https://komarev.com/ghpvc/?username=HeyWasup1337&color=6366f1&style=flat-square&label=Profile+views" alt="profile views"/>
+  <a href="https://engineer144014.pythonanywhere.com"><img src="https://img.shields.io/badge/Portfolio-online-06b6d4?style=flat-square&logo=googlechrome&logoColor=white" alt="portfolio"/></a>
 </p>
 
 </div>
 
-## 👋 Обо мне
+## 👋 About me
 
 ```python
-class SardorTashmatov:
+class Engineer:
     role      = "Full-stack Developer"
     backend   = ["Python", "Django", "Flask", "aiogram", "Celery"]
     frontend  = ["HTML5", "CSS3", "JavaScript", "UX/UI"]
     databases = ["PostgreSQL", "MySQL", "SQLite", "Redis", "Supabase"]
     tools     = ["Git", "Linux", "PythonAnywhere", "Figma"]
-    languages = ["Русский", "O'zbek", "English"]
+    languages = ["English", "Russian", "Uzbek"]
 
     def motto(self):
-        return "Делаю продукт целиком: от базы данных до последнего пикселя."
+        return "I build the whole product: from the database to the last pixel."
 ```
 
-- 🔭 Сейчас работаю над **онлайн-школой** с видеоуроками, досками и опросами в реальном времени
-- 🗺️ Сделал **Wayable** — карту доступности городов для людей с инвалидностью
-- 🤖 Пишу **Telegram-ботов** и SaaS-платформы на aiogram
-- 🎨 Начинал как фронтенд-разработчик и UX/UI-дизайнер, поэтому люблю аккуратные интерфейсы
-- ⚡ Интересно: realtime (WebSockets, Django Channels), фоновые задачи, платёжные интеграции
+- 🔭 Currently building an **online school** platform with live lessons, whiteboards and real-time polls
+- 🗺️ Built **Wayable**, an accessibility map of cities for people with disabilities
+- 🤖 Building **Telegram bots** and SaaS platforms with aiogram
+- 🎨 Started out as a frontend developer and UX/UI designer, so I care about clean interfaces
+- ⚡ Interested in real-time apps (WebSockets, Django Channels), background jobs and payment integrations
 
-## 🛠️ Стек
+## 🛠️ Tech stack
 
 <div align="center">
 
@@ -44,24 +44,24 @@ class SardorTashmatov:
 
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
-**Базы данных и инфраструктура**
+**Databases & infrastructure**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,supabase,linux&theme=dark" />
 
-**Инструменты**
+**Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 
 </div>
 
-## 🚀 Проекты
+## 🚀 Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🗺️ [Wayable — карта доступности](https://github.com/HeyWasup1337/wayable-accessmap)
-Отмечай на карте пандусы, лифты, доступные туалеты и барьеры. Маршрут для коляски в обход лестниц, индекс доступности района, проверка мест сообществом, 3 темы (включая контрастную) и 3 языка.
+### 🗺️ [Wayable: accessibility map](https://github.com/HeyWasup1337/wayable-accessmap)
+Mark ramps, elevators, accessible restrooms and barriers on a map. Wheelchair routing that avoids stairs, a neighborhood accessibility score, community verification, 3 themes (including high contrast) and 3 languages.
 
 `JavaScript` `Leaflet` `OpenStreetMap` `Supabase`
 
@@ -69,7 +69,7 @@ class SardorTashmatov:
 <td width="50%" valign="top">
 
 ### 🛍️ [ShopBot PRO](https://github.com/HeyWasup1337/TGShop)
-SaaS-платформа для Telegram-каналов и магазинов: каталог, заказы, админ-панель, подписка PRO с пробным периодом.
+SaaS platform for Telegram channels and shops: catalog, orders, admin panel and a PRO subscription with a free trial.
 
 `Python` `aiogram 3` `aiosqlite` `asyncio`
 
@@ -78,8 +78,8 @@ SaaS-платформа для Telegram-каналов и магазинов: к
 <tr>
 <td width="50%" valign="top">
 
-### 💼 [Портфолио](https://github.com/HeyWasup1337/Portfolio)
-Персональный сайт с анимациями на Canvas, Intersection Observer и админкой для проектов. [Live demo →](https://engineer144014.pythonanywhere.com)
+### 💼 [Portfolio](https://github.com/HeyWasup1337/Portfolio)
+Personal website with Canvas animations, Intersection Observer effects and an admin panel for projects. [Live demo →](https://engineer144014.pythonanywhere.com)
 
 `Django` `JavaScript` `CSS Grid` `Pillow`
 
@@ -87,7 +87,7 @@ SaaS-платформа для Telegram-каналов и магазинов: к
 <td width="50%" valign="top">
 
 ### 🏪 [DC Market](https://github.com/HeyWasup1337/DC)
-Веб-магазин на Django: каталог, корзина, дизайн-модуль и маркетплейс.
+Django web store with a product catalog, cart, design module and marketplace.
 
 `Django` `SQLite` `HTML/CSS`
 
@@ -95,7 +95,7 @@ SaaS-платформа для Telegram-каналов и магазинов: к
 </tr>
 </table>
 
-## 📊 Статистика
+## 📊 GitHub stats
 
 <div align="center">
 
