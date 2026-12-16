@@ -2,7 +2,7 @@
 
 Full-stack developer working with Python, Django and Node.js. I design and build web applications end to end: data models and APIs, real-time communication over WebSockets and WebRTC, background processing, Telegram integrations and the user interface.
 
-[Portfolio](https://engineer144014.pythonanywhere.com)
+**Portfolio:** [heywasup1337.github.io](https://heywasup1337.github.io)
 
 ### Tech stack
 
@@ -24,7 +24,6 @@ Full-stack developer working with Python, Django and Node.js. I design and build
 | [Pulse](https://github.com/HeyWasup1337/pulse-messenger) | Real-time messenger with direct messages, groups and channels, reactions and search, voice and video calls with screen sharing, end-to-end encrypted secret chats, disappearing messages, stickers and GIFs, PWA support and push notifications. Covered by 49 automated tests. | Django, Django Channels, PostgreSQL, Redis, Docker |
 | [Wayable](https://github.com/HeyWasup1337/wayable-accessmap) | Crowdsourced accessibility map. Wheelchair-friendly routing that avoids barriers, an area accessibility score, community verification of places, high-contrast theme and three interface languages. | JavaScript, Leaflet, OpenStreetMap, Supabase |
 | [ShopBot PRO](https://github.com/HeyWasup1337/TGShop) | SaaS platform for Telegram channels and online shops: product catalog, order management, admin tools and a subscription model with a trial period. | Python, aiogram 3, aiosqlite |
-| [Portfolio](https://github.com/HeyWasup1337/Portfolio) | Personal website with a content admin panel and Canvas-based animations. [Live](https://engineer144014.pythonanywhere.com) | Django, JavaScript, CSS |
 | [DC Market](https://github.com/HeyWasup1337/DC) | E-commerce web application with catalog, cart and marketplace modules. | Django, SQLite |
 
 ### GitHub activity
